@@ -1,0 +1,11 @@
+{
+  "_comment": "TEMPLATE for the Wonderwall x Boulevard of Broken Dreams idea. Supply your own legally obtained local files, run `musicgrid analyse` on each, then set the cell numbers to the bars you want (see blocks.png). No audio is ever committed to this repo. Boulevard (Fm-Ab-Eb-Bb) goes up 1 semitone to meet Wonderwall (F#m-A-E-B).",
+  "sources": {"wonderwall": "../work/wonderwall", "boulevard": "../work/boulevard"},
+  "subdivision": 1,
+  "tempo": 86,
+  "slots": [
+    {"layers": [{"source": "boulevard", "cell": 0, "stems": ["drums", "bass", "guitar", "other"], "semitones": 1}], "repeat": 1},
+    {"layers": [{"source": "boulevard", "cell": 1, "stems": ["drums", "bass", "guitar", "other"], "semitones": 1}, {"source": "wonderwall", "cell": 8, "stems": ["vocals"]}]},
+    {"layers": [{"source": "boulevard", "cell": 2, "stems": ["drums", "bass", "guitar", "other"], "semitones": 1}, {"source": "wonderwall", "cell": 9, "stems": ["vocals"]}]}
+  ]
+}

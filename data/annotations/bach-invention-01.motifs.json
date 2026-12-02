@@ -1,0 +1,2156 @@
+{
+ "piece": "J. S. Bach, Invention No. 1 in C major, BWV 772",
+ "score": "data/scores/bach-invention-01.mid",
+ "positions": "start is bar:beat, both 1-based, 4 beats per bar; first_note_index counts notes within one hand from 0",
+ "motifs": {
+  "1": {
+   "voice": 0,
+   "start": "1:1.25",
+   "notes": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "free_last_interval": false,
+   "metric_position": "second sixteenth of a half-bar"
+  },
+  "2": {
+   "voice": 0,
+   "start": "1:2.25",
+   "notes": [
+    "D",
+    "E",
+    "C",
+    "G"
+   ],
+   "free_last_interval": true,
+   "metric_position": "second sixteenth of a half-bar"
+  },
+  "3": {
+   "voice": 0,
+   "start": "1:3.5",
+   "notes": [
+    "C",
+    "B",
+    "C",
+    "D"
+   ],
+   "free_last_interval": false,
+   "metric_position": "second eighth of a half-bar"
+  }
+ },
+ "source": "Found by musicgrid's motif finder; every tag approved by hand on 2026-12-01. On 2026-12-02 the finder gained a metric-position rule (prefer readings that start where the seed starts in the half-bar); the 34 tags it produced in 10 passages replaced 31 earlier ones and were approved by hand, and are marked with an 'approved' note.",
+ "reference": "https://www.schoolofcomposition.com/bach-invention-1-analysis/",
+ "tags": [
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 0,
+   "n_notes": 4,
+   "start": "1:1.25",
+   "notes": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 4,
+   "n_notes": 4,
+   "start": "1:2.25",
+   "notes": [
+    "D",
+    "E",
+    "C",
+    "G"
+   ],
+   "status": "approved",
+   "final_interval_steps": 4
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 0,
+   "n_notes": 4,
+   "start": "1:3.25",
+   "notes": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "3",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 8,
+   "n_notes": 4,
+   "start": "1:3.5",
+   "notes": [
+    "C",
+    "B",
+    "C",
+    "D"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 4,
+   "n_notes": 4,
+   "start": "1:4.25",
+   "notes": [
+    "D",
+    "E",
+    "C",
+    "G"
+   ],
+   "status": "approved",
+   "final_interval_steps": 4
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 12,
+   "n_notes": 4,
+   "start": "2:1.25",
+   "notes": [
+    "G",
+    "A",
+    "B",
+    "C"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 16,
+   "n_notes": 4,
+   "start": "2:2.25",
+   "notes": [
+    "A",
+    "B",
+    "G",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": 4
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 9,
+   "n_notes": 4,
+   "start": "2:3.25",
+   "notes": [
+    "G",
+    "A",
+    "B",
+    "C"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 13,
+   "n_notes": 4,
+   "start": "2:4.25",
+   "notes": [
+    "A",
+    "B",
+    "G",
+    "C"
+   ],
+   "status": "approved",
+   "final_interval_steps": 3
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 24,
+   "n_notes": 4,
+   "start": "3:1.25",
+   "notes": [
+    "A",
+    "G",
+    "F",
+    "E"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 17,
+   "n_notes": 4,
+   "start": "3:1.5",
+   "notes": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 28,
+   "n_notes": 4,
+   "start": "3:2.25",
+   "notes": [
+    "G",
+    "F",
+    "A",
+    "G"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 32,
+   "n_notes": 4,
+   "start": "3:3.25",
+   "notes": [
+    "F",
+    "E",
+    "D",
+    "C"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 21,
+   "n_notes": 4,
+   "start": "3:3.5",
+   "notes": [
+    "G",
+    "A",
+    "B",
+    "C"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 36,
+   "n_notes": 4,
+   "start": "3:4.25",
+   "notes": [
+    "E",
+    "D",
+    "F",
+    "E"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 40,
+   "n_notes": 4,
+   "start": "4:1.25",
+   "notes": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 25,
+   "n_notes": 4,
+   "start": "4:1.5",
+   "notes": [
+    "E",
+    "F#",
+    "G",
+    "A"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 44,
+   "n_notes": 4,
+   "start": "4:2.25",
+   "notes": [
+    "C",
+    "B",
+    "D",
+    "C"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 48,
+   "n_notes": 4,
+   "start": "4:3.25",
+   "notes": [
+    "B",
+    "A",
+    "G",
+    "F#"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 52,
+   "n_notes": 4,
+   "start": "4:4.25",
+   "notes": [
+    "A",
+    "G",
+    "B",
+    "A"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 31,
+   "n_notes": 4,
+   "start": "5:1.25",
+   "notes": [
+    "D",
+    "E",
+    "F#",
+    "G"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 35,
+   "n_notes": 4,
+   "start": "5:2.25",
+   "notes": [
+    "E",
+    "F#",
+    "D",
+    "G"
+   ],
+   "status": "approved",
+   "final_interval_steps": 3
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 60,
+   "n_notes": 4,
+   "start": "5:3.25",
+   "notes": [
+    "A",
+    "G",
+    "F#",
+    "E"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 39,
+   "n_notes": 4,
+   "start": "5:3.5",
+   "notes": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 64,
+   "n_notes": 4,
+   "start": "5:4.25",
+   "notes": [
+    "G",
+    "F#",
+    "A",
+    "G"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 68,
+   "n_notes": 4,
+   "start": "6:1.25",
+   "notes": [
+    "B",
+    "A",
+    "C",
+    "B"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "on_metre": false,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 43,
+   "n_notes": 4,
+   "start": "6:1.5",
+   "notes": [
+    "F#",
+    "G",
+    "E",
+    "B"
+   ],
+   "status": "approved",
+   "final_interval_steps": -3
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 72,
+   "n_notes": 4,
+   "start": "6:2.25",
+   "notes": [
+    "D",
+    "C",
+    "E",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 50,
+   "n_notes": 4,
+   "start": "7:1.25",
+   "notes": [
+    "G",
+    "A",
+    "B",
+    "C"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 54,
+   "n_notes": 4,
+   "start": "7:2.25",
+   "notes": [
+    "A",
+    "B",
+    "G",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": 4
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 84,
+   "n_notes": 4,
+   "start": "7:3.25",
+   "notes": [
+    "G",
+    "A",
+    "B",
+    "C"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "3",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 58,
+   "n_notes": 4,
+   "start": "7:3.5",
+   "notes": [
+    "G",
+    "F#",
+    "G",
+    "A"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 88,
+   "n_notes": 4,
+   "start": "7:4.25",
+   "notes": [
+    "A",
+    "B",
+    "G",
+    "F#"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 62,
+   "n_notes": 4,
+   "start": "8:1.25",
+   "notes": [
+    "D",
+    "E",
+    "F#",
+    "G"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 66,
+   "n_notes": 4,
+   "start": "8:2.25",
+   "notes": [
+    "E",
+    "F#",
+    "D",
+    "A"
+   ],
+   "status": "approved",
+   "final_interval_steps": 4
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 92,
+   "n_notes": 4,
+   "start": "8:3.25",
+   "notes": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 96,
+   "n_notes": 4,
+   "start": "8:4.25",
+   "notes": [
+    "B",
+    "C",
+    "A",
+    "B"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 74,
+   "n_notes": 4,
+   "start": "9:1.25",
+   "notes": [
+    "G",
+    "F",
+    "E",
+    "D"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 78,
+   "n_notes": 4,
+   "start": "9:2.25",
+   "notes": [
+    "F",
+    "E",
+    "G",
+    "F"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 100,
+   "n_notes": 4,
+   "start": "9:3.25",
+   "notes": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 82,
+   "n_notes": 4,
+   "start": "9:3.5",
+   "notes": [
+    "E",
+    "F",
+    "D",
+    "E"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1,
+   "reading_by": [
+    "musicgrid motif finder"
+   ],
+   "alternatives": [
+    {
+     "motif": "3",
+     "transform": "I",
+     "scale": 1.0,
+     "altered": "two of three intervals modified (strict inversion would be E F E D)",
+     "reading_by": [
+      "UNISA Grade 6 commentary"
+     ],
+     "basis": "role: eighth-note counterpoint against the inverted motif in the right hand, as the countermotif accompanies the subject in bar 1"
+    }
+   ]
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 104,
+   "n_notes": 4,
+   "start": "9:4.25",
+   "notes": [
+    "C",
+    "B",
+    "D",
+    "C"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 86,
+   "n_notes": 4,
+   "start": "10:1.25",
+   "notes": [
+    "A",
+    "G",
+    "F",
+    "E"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 90,
+   "n_notes": 4,
+   "start": "10:2.25",
+   "notes": [
+    "G",
+    "F",
+    "A",
+    "G"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 108,
+   "n_notes": 4,
+   "start": "10:3.25",
+   "notes": [
+    "E",
+    "D",
+    "C",
+    "B"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 94,
+   "n_notes": 4,
+   "start": "10:3.5",
+   "notes": [
+    "F",
+    "G",
+    "E",
+    "F"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1,
+   "reading_by": [
+    "musicgrid motif finder"
+   ],
+   "alternatives": [
+    {
+     "motif": "3",
+     "transform": "I",
+     "scale": 1.0,
+     "altered": "two of three intervals modified (strict inversion would be F G F E)",
+     "reading_by": [
+      "UNISA Grade 6 commentary"
+     ],
+     "basis": "role: eighth-note counterpoint against the inverted motif in the right hand"
+    }
+   ]
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 112,
+   "n_notes": 4,
+   "start": "10:4.25",
+   "notes": [
+    "D",
+    "C#",
+    "E",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 98,
+   "n_notes": 4,
+   "start": "11:1.25",
+   "notes": [
+    "Bb",
+    "A",
+    "G",
+    "F"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 116,
+   "n_notes": 4,
+   "start": "11:1.5",
+   "notes": [
+    "C#",
+    "D",
+    "E",
+    "F"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 102,
+   "n_notes": 4,
+   "start": "11:2.25",
+   "notes": [
+    "A",
+    "G",
+    "Bb",
+    "A"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 106,
+   "n_notes": 4,
+   "start": "11:3.25",
+   "notes": [
+    "G",
+    "F",
+    "E",
+    "D"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 120,
+   "n_notes": 4,
+   "start": "11:3.5",
+   "notes": [
+    "A",
+    "B",
+    "C#",
+    "D"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 110,
+   "n_notes": 4,
+   "start": "11:4.25",
+   "notes": [
+    "F",
+    "E",
+    "G",
+    "F"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 114,
+   "n_notes": 4,
+   "start": "12:1.25",
+   "notes": [
+    "E",
+    "D",
+    "C",
+    "B"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 124,
+   "n_notes": 4,
+   "start": "12:1.5",
+   "notes": [
+    "F#",
+    "G#",
+    "A",
+    "B"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 118,
+   "n_notes": 4,
+   "start": "12:2.25",
+   "notes": [
+    "D",
+    "C",
+    "E",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 122,
+   "n_notes": 4,
+   "start": "12:3.25",
+   "notes": [
+    "C",
+    "B",
+    "A",
+    "G#"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 126,
+   "n_notes": 4,
+   "start": "12:4.25",
+   "notes": [
+    "B",
+    "A",
+    "C",
+    "B"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 130,
+   "n_notes": 4,
+   "start": "13:1.25",
+   "notes": [
+    "E",
+    "F#",
+    "G#",
+    "A"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 134,
+   "n_notes": 4,
+   "start": "13:2.25",
+   "notes": [
+    "F#",
+    "G#",
+    "E",
+    "E"
+   ],
+   "status": "approved",
+   "final_interval_steps": 7
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 138,
+   "n_notes": 4,
+   "start": "13:3.25",
+   "notes": [
+    "D",
+    "C",
+    "E",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "on_metre": false,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 134,
+   "n_notes": 4,
+   "start": "13:3.25",
+   "notes": [
+    "B",
+    "A",
+    "G",
+    "F#"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 142,
+   "n_notes": 4,
+   "start": "13:4.25",
+   "notes": [
+    "C",
+    "B",
+    "D",
+    "C"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 138,
+   "n_notes": 4,
+   "start": "13:4.25",
+   "notes": [
+    "A",
+    "G#",
+    "B",
+    "A"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 146,
+   "n_notes": 4,
+   "start": "14:1.25",
+   "notes": [
+    "A",
+    "G#",
+    "B",
+    "A"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "on_metre": false
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 142,
+   "n_notes": 4,
+   "start": "14:1.25",
+   "notes": [
+    "C",
+    "B",
+    "D",
+    "C"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "on_metre": false,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 150,
+   "n_notes": 4,
+   "start": "14:2.25",
+   "notes": [
+    "E",
+    "F",
+    "D",
+    "G#"
+   ],
+   "status": "approved",
+   "final_interval_steps": -4
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 146,
+   "n_notes": 4,
+   "start": "14:2.25",
+   "notes": [
+    "E",
+    "D",
+    "F",
+    "E"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 154,
+   "n_notes": 4,
+   "start": "14:3.25",
+   "notes": [
+    "F",
+    "E",
+    "D",
+    "C"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 161,
+   "n_notes": 4,
+   "start": "15:1.25",
+   "notes": [
+    "A",
+    "G",
+    "F",
+    "E"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 165,
+   "n_notes": 4,
+   "start": "15:2.25",
+   "notes": [
+    "G",
+    "F",
+    "A",
+    "G"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 155,
+   "n_notes": 4,
+   "start": "15:3.25",
+   "notes": [
+    "E",
+    "D",
+    "C",
+    "B"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 159,
+   "n_notes": 4,
+   "start": "15:4.25",
+   "notes": [
+    "D",
+    "C#",
+    "E",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 169,
+   "n_notes": 4,
+   "start": "16:1.25",
+   "notes": [
+    "E",
+    "F",
+    "G",
+    "A"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 173,
+   "n_notes": 4,
+   "start": "16:2.25",
+   "notes": [
+    "F",
+    "G",
+    "E",
+    "F"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 163,
+   "n_notes": 4,
+   "start": "16:3.25",
+   "notes": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 167,
+   "n_notes": 4,
+   "start": "16:4.25",
+   "notes": [
+    "B",
+    "C",
+    "A",
+    "B"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 177,
+   "n_notes": 4,
+   "start": "17:1.25",
+   "notes": [
+    "G",
+    "F",
+    "E",
+    "D"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 181,
+   "n_notes": 4,
+   "start": "17:2.25",
+   "notes": [
+    "F",
+    "E",
+    "G",
+    "F"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 171,
+   "n_notes": 4,
+   "start": "17:3.25",
+   "notes": [
+    "D",
+    "C",
+    "B",
+    "A"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 175,
+   "n_notes": 4,
+   "start": "17:4.25",
+   "notes": [
+    "C",
+    "B",
+    "D",
+    "C"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 185,
+   "n_notes": 4,
+   "start": "18:1.25",
+   "notes": [
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 189,
+   "n_notes": 4,
+   "start": "18:2.25",
+   "notes": [
+    "E",
+    "F",
+    "D",
+    "E"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 179,
+   "n_notes": 4,
+   "start": "18:3.25",
+   "notes": [
+    "G",
+    "A",
+    "Bb",
+    "C"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 183,
+   "n_notes": 4,
+   "start": "18:4.25",
+   "notes": [
+    "A",
+    "Bb",
+    "G",
+    "A"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 193,
+   "n_notes": 4,
+   "start": "19:1.25",
+   "notes": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 187,
+   "n_notes": 4,
+   "start": "19:1.5",
+   "notes": [
+    "Bb",
+    "A",
+    "G",
+    "F"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 197,
+   "n_notes": 4,
+   "start": "19:2.25",
+   "notes": [
+    "D",
+    "E",
+    "C",
+    "D"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 201,
+   "n_notes": 4,
+   "start": "19:3.25",
+   "notes": [
+    "E",
+    "F",
+    "G",
+    "A"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 191,
+   "n_notes": 4,
+   "start": "19:3.5",
+   "notes": [
+    "D",
+    "C",
+    "Bb",
+    "A"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 205,
+   "n_notes": 4,
+   "start": "19:4.25",
+   "notes": [
+    "F",
+    "G",
+    "E",
+    "F"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 209,
+   "n_notes": 4,
+   "start": "20:1.25",
+   "notes": [
+    "G",
+    "A",
+    "B",
+    "C"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "3",
+   "transform": "R",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 195,
+   "n_notes": 4,
+   "start": "20:1.5",
+   "notes": [
+    "F",
+    "E",
+    "D",
+    "E"
+   ],
+   "status": "approved",
+   "reading_by": [
+    "musicgrid motif finder",
+    "School of Composition analysis"
+   ],
+   "alternatives": [
+    {
+     "motif": "1",
+     "transform": "I",
+     "scale": 2.0,
+     "altered": "last note changed (strict form would be F E D C)",
+     "reading_by": [
+      "UNISA Grade 6 commentary"
+     ],
+     "basis": "sequence: third step after B♭ A G F and D C B♭ A (bars 19-20)"
+    }
+   ]
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 213,
+   "n_notes": 4,
+   "start": "20:2.25",
+   "notes": [
+    "A",
+    "B",
+    "G",
+    "C"
+   ],
+   "status": "approved",
+   "final_interval_steps": 3,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 199,
+   "n_notes": 4,
+   "start": "20:3.25",
+   "notes": [
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 203,
+   "n_notes": 4,
+   "start": "20:4.25",
+   "notes": [
+    "E",
+    "F",
+    "D",
+    "E"
+   ],
+   "status": "approved",
+   "final_interval_steps": 1
+  },
+  {
+   "motif": "1",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 222,
+   "n_notes": 4,
+   "start": "21:1.25",
+   "notes": [
+    "Bb",
+    "A",
+    "G",
+    "F"
+   ],
+   "status": "approved",
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 2.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 207,
+   "n_notes": 4,
+   "start": "21:1.5",
+   "notes": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "status": "approved"
+  },
+  {
+   "motif": "2",
+   "transform": "I",
+   "scale": 1.0,
+   "voice": 0,
+   "hand": "right",
+   "first_note_index": 226,
+   "n_notes": 4,
+   "start": "21:2.25",
+   "notes": [
+    "A",
+    "G",
+    "Bb",
+    "A"
+   ],
+   "status": "approved",
+   "final_interval_steps": -1,
+   "approved": "2026-12-02, metric-position rule"
+  },
+  {
+   "motif": "1",
+   "transform": "T",
+   "scale": 1.0,
+   "voice": 1,
+   "hand": "left",
+   "first_note_index": 211,
+   "n_notes": 4,
+   "start": "21:3.25",
+   "notes": [
+    "D",
+    "E",
+    "F",
+    "G"
+   ],
+   "status": "approved"
+  }
+ ],
+ "untagged_review": {
+  "status": "suggested",
+  "how": "Each passage left untagged by the finder, read against the two analyses below. These are suggestions and have not been approved. 'after_metric_rule' records whether the metric-position rule (2026-12-02) has since tagged the passage.",
+  "sources": [
+   "https://www.teoria.com/en/articles/BWV772/",
+   "UNISA Theory of Music Grade 6, Analytical Commentary on BWV 772 (2015)"
+  ],
+  "passages": [
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 8,
+    "n_notes": 1,
+    "start": "2:1.5",
+    "label": "link",
+    "reading": "Bass drops an octave under the end of the subject; neither source assigns it a motif.",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 20,
+    "n_notes": 4,
+    "start": "2:3.5",
+    "label": "motif",
+    "reading": "Motif 3 (countermotif) with the last note altered: G F G E instead of G F G A.",
+    "source": "UNISA Grade 6 commentary lists 'countermotif (last note altered)' at 2:3a-3:1a",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 28,
+    "n_notes": 2,
+    "start": "3:2.25",
+    "label": "motif",
+    "reading": "Middle of motif 2 inverted with a second as the last interval (G F A G). The sequence runs in half-bar units from 3:1.25: A G F E | G F A G.",
+    "source": "UNISA Grade 6 commentary lists 'motif inverted and treated sequentially' at 3:1a-5:1a",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 20,
+    "n_notes": 1,
+    "start": "3:3",
+    "label": "motif",
+    "reading": "Last note of motif 1 augmented: B C D E in eighth notes, from 3:1.5.",
+    "source": "UNISA Grade 6 commentary lists 'first four notes of the motif in augmentation' at 3:1b-3:3a",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 29,
+    "n_notes": 2,
+    "start": "4:3.5",
+    "label": "link",
+    "reading": "B to a held C leads into the G major arrival in bar 5.",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 54,
+    "n_notes": 5,
+    "start": "4:4.75",
+    "label": "motif+link",
+    "reading": "B A ends the last sequence unit (motif 2 inverted, B A G F# A G B A); D C D is a cadential link into G major.",
+    "source": "UNISA Grade 6 commentary",
+    "after_metric_rule": "partly tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 74,
+    "n_notes": 10,
+    "start": "6:2.75",
+    "label": "motif+cadence",
+    "reading": "E D ends the turn D C E D (motif 2 inverted with a second); the rest is the perfect cadence in G major at 7:1.",
+    "source": "UNISA Grade 6 commentary assigns nothing in the right hand after 6:1a",
+    "after_metric_rule": "partly tagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 47,
+    "n_notes": 3,
+    "start": "6:3.75",
+    "label": "cadence",
+    "reading": "Bass of the perfect cadence in G major (D to G at 7:1.25).",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 70,
+    "n_notes": 4,
+    "start": "8:3.5",
+    "label": "motif",
+    "reading": "Motif 3 (countermotif) with the last note altered: D C D G instead of D C D E.",
+    "source": "UNISA Grade 6 commentary lists 'countermotif' at 8:3a-9:1a",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 102,
+    "n_notes": 2,
+    "start": "11:2.25",
+    "label": "motif",
+    "reading": "Middle of motif 2 inverted with a second (A G Bb A); same sequence as the right hand in bars 3-4, an octave lower.",
+    "source": "UNISA Grade 6 commentary lists 'motif inverted and treated sequentially' at 11:1a-13:1a",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 119,
+    "n_notes": 1,
+    "start": "11:3",
+    "label": "motif",
+    "reading": "Last note of motif 1 augmented (C# D E F, from 11:1.5).",
+    "source": "UNISA Grade 6 commentary lists augmentation at 11:1b-11:3a",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 128,
+    "n_notes": 2,
+    "start": "12:3.5",
+    "label": "link",
+    "reading": "C D leads into the A minor arrival in bar 13.",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 128,
+    "n_notes": 5,
+    "start": "12:4.75",
+    "label": "motif+link",
+    "reading": "C B ends the last sequence unit (C B A G# B A C B); E D E is a link into A minor.",
+    "source": "UNISA Grade 6 commentary",
+    "after_metric_rule": "partly tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 138,
+    "n_notes": 2,
+    "start": "13:3.25",
+    "label": "motif",
+    "reading": "Start of a descending sequence of turns: D C E D | C B D C, each motif 2 inverted with a second.",
+    "source": "teoria: subject inverted in bars 13-14; UNISA Grade 6 commentary assigns nothing in the right hand here",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 144,
+    "n_notes": 2,
+    "start": "13:4.75",
+    "label": "motif",
+    "reading": "Second turn of the same sequence (C B D C).",
+    "source": "as above",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 148,
+    "n_notes": 7,
+    "start": "14:2.75",
+    "label": "motif+cadence",
+    "reading": "F E ends the rising turn E D F E; A E E A A is the perfect cadence in A minor at 15:1.",
+    "after_metric_rule": "partly tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 158,
+    "n_notes": 3,
+    "start": "14:4.5",
+    "label": "cadence",
+    "reading": "Melody of the perfect cadence in A minor (C B A to A).",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 197,
+    "n_notes": 2,
+    "start": "19:2.25",
+    "label": "motif",
+    "reading": "Middle of motif 2 with a second as the last interval (D E C D). The sequence units are C D E F D E C D | E F G A F G E F | G A B C A B G C.",
+    "source": "UNISA Grade 6 commentary lists 'motif used in sequence' at 19:1a-20:3a",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 190,
+    "n_notes": 1,
+    "start": "19:3",
+    "label": "motif",
+    "reading": "Last note of motif 1 augmented and inverted (Bb A G F, from 19:1.5).",
+    "source": "UNISA Grade 6 commentary lists augmentation and inversion at 19:1b-19:3a",
+    "after_metric_rule": "now tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 215,
+    "n_notes": 6,
+    "start": "20:2.75",
+    "label": "motif+free",
+    "reading": "G C ends motif 2 with a fourth (A B G C); G E D C is free counterpoint leading to bar 21.",
+    "source": "UNISA Grade 6 commentary",
+    "after_metric_rule": "partly tagged"
+   },
+   {
+    "voice": 0,
+    "hand": "right",
+    "first_note_index": 232,
+    "n_notes": 6,
+    "start": "21:3.75",
+    "label": "cadence",
+    "reading": "Final perfect cadence.",
+    "after_metric_rule": "still untagged"
+   },
+   {
+    "voice": 1,
+    "hand": "left",
+    "first_note_index": 215,
+    "n_notes": 2,
+    "start": "21:4.5",
+    "label": "cadence",
+    "reading": "Bass of the final cadence (G to C).",
+    "after_metric_rule": "still untagged"
+   }
+  ]
+ },
+ "segmentation_disagreements": [
+  {
+   "where": "RH 3:1-5:1, LH 11:1-13:1, RH 5:3-6:3, LH 13:3-14:3, RH 13:3-14:2, RH 19:1-20:3, RH 21:1-21:3",
+   "issue": "In these stepwise sequences the finder starts each motif two or three sixteenths late, so a note or two between statements are left untagged. Both sources start every unit on the second sixteenth of a half-bar, which is where the subject itself starts.",
+   "resolved": "by the metric-position rule, 2026-12-02"
+  },
+  {
+   "where": "LH 3:1, RH 11:1, LH 19:1",
+   "issue": "The finder reads C B C D (and its transpositions) as motif 3. UNISA reads the notes from one eighth later as augmented motif 1 (B C D E), which makes a three-step sequence. The first note ends the previous subject.",
+   "resolved": "by the metric-position rule, 2026-12-02"
+  },
+  {
+   "where": "LH 20:1.5",
+   "issue": "The finder reads F E D E as motif 3 in retrograde. UNISA reads it as the third augmented and inverted unit of motif 1, with the last note altered.",
+   "resolved": "recorded as alternative readings on the tags, 2026-12-02"
+  },
+  {
+   "where": "RH 21:2.75",
+   "issue": "Motif 3 at double speed (Bb A B C) is doubtful; both sources read bar 21 from beat 3 onward as the closing cadence.",
+   "resolved": "by the metric-position rule, 2026-12-02"
+  },
+  {
+   "where": "LH 9:3.5, LH 10:3.5",
+   "issue": "The finder reads E F D E as motif 2 augmented. UNISA calls it the countermotif, inverted and modified.",
+   "resolved": "recorded as alternative readings on the tags, 2026-12-02"
+  }
+ ],
+ "source_analyses": [
+  "https://www.schoolofcomposition.com/bach-invention-1-analysis/",
+  "https://www.teoria.com/en/articles/BWV772/",
+  "UNISA Theory of Music Grade 6, Analytical Commentary on BWV 772 (2015)"
+ ],
+ "alternatives_note": "A tag with 'alternatives' is a passage where published analyses disagree. The tag itself is the reading that matches the intervals exactly; each alternative gives the other motif, its form, how it is altered, who reads it that way, and on what grounds. Both readings are legitimate, so a model should not be penalised for choosing either."
+}

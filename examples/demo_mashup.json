@@ -1,0 +1,20 @@
+{
+  "_comment": "Mashup of the two synthetic demo songs (python examples/make_demo_songs.py). demo_b is in F minor, so +1 semitone puts it in F# minor with demo_a. Cells are bars.",
+  "sources": {"a": "../work/demo_a", "b": "../work/demo_b"},
+  "subdivision": 1,
+  "tempo": 85,
+  "slots": [
+    {"layers": [{"source": "b", "cell": 0, "stems": ["drums", "bass", "guitar"], "semitones": 1}]},
+    {"layers": [{"source": "b", "cell": 1, "stems": ["drums", "bass", "guitar"], "semitones": 1}]},
+    {"layers": [{"source": "b", "cell": 2, "stems": ["drums", "bass", "guitar"], "semitones": 1}]},
+    {"layers": [{"source": "b", "cell": 3, "stems": ["drums", "bass", "guitar"], "semitones": 1}]},
+    {"layers": [{"source": "b", "cell": 4, "stems": ["drums", "bass", "guitar"], "semitones": 1}, {"source": "a", "cell": 0, "stems": ["vocals"]}]},
+    {"layers": [{"source": "b", "cell": 5, "stems": ["drums", "bass", "guitar"], "semitones": 1}, {"source": "a", "cell": 1, "stems": ["vocals"]}]},
+    {"layers": [{"source": "b", "cell": 6, "stems": ["drums", "bass", "guitar"], "semitones": 1}, {"source": "a", "cell": 2, "stems": ["vocals"]}]},
+    {"layers": [{"source": "b", "cell": 7, "stems": ["drums", "bass", "guitar"], "semitones": 1}, {"source": "a", "cell": 3, "stems": ["vocals"]}]},
+    {"layers": [{"source": "a", "cell": 4, "stems": ["drums", "bass", "guitar"]}, {"source": "b", "cell": 4, "stems": ["vocals"], "semitones": 1}]},
+    {"layers": [{"source": "a", "cell": 5, "stems": ["drums", "bass", "guitar"]}, {"source": "b", "cell": 5, "stems": ["vocals"], "semitones": 1}]},
+    {"layers": [{"source": "a", "cell": 6, "stems": ["drums", "bass", "guitar"]}, {"source": "b", "cell": 6, "stems": ["vocals"], "semitones": 1}]},
+    {"layers": [{"source": "a", "cell": 7}], "repeat": 2}
+  ]
+}

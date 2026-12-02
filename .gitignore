@@ -1,0 +1,21 @@
+# Never commit audio: copyrighted songs stay local.
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.aiff
+*.aif
+work/
+out/
+renders/
+
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# local tool settings
+.claude/
